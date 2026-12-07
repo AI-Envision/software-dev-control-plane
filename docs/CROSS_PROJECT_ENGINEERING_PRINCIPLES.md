@@ -29,6 +29,16 @@ A **bounded adaptive candidate loop**:
 
 Algorithm selection is pragmatic: beam / best-first search, successive halving, bandit exploration/exploitation, Pareto selection and memoization are *options*, not prescribed infrastructure. This approach is not necessarily classical dynamic programming, and it does not guarantee a global optimum.
 
+## Method selection: deterministic first, generative when necessary (adopted 2026-12-07)
+
+For media and other applicable automation, choose the **least costly method that actually meets the required quality, reliability and creative intent**. Consider deterministic editing and asset reuse, selective AI-assisted masking/compositing, image-based/2.5D animation and generative video as candidate methods. This is a *selection heuristic*, not a forced sequence and not a ban on generative tools.
+
+- Compare art direction, temporal/identity consistency, deterministic reproducibility, permissions, controllability, latency, expected failure rate and **cost per accepted output** (including failed retries and human QC time).
+- Favor fixed assets, overlays, stable scene and lighting references, and local editing when adequate. Escalate to generation for genuinely new motion, acting or effects that other routes cannot meet.
+- Preserve shot lineage, source, provenance, method selection rationale, estimates versus measurements and a fallback/coverage redesign; retry only affected segments.
+- Integrate with the existing adaptive-search evaluator and zero-default-paid-API approval gate; do not create a separate framework for method selection without demonstrated need.
+- MVP: test a production-method choice on real storyboard requirements using existing tooling and offline mocks; verify rejected routes and constraint failures. Treat runtime installation and provider connectivity as separate unverified rollout steps.
+
 ## Module contracts and MVPs
 
 - Each domain component has **one coherent behavioral MVP** with explicit inputs, outputs, invariants and acceptance tests. Do not define MVP success by an arbitrary number of generated variants.
