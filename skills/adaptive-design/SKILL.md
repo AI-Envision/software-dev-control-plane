@@ -28,6 +28,12 @@ Source: [cross-project principles](../../docs/CROSS_PROJECT_ENGINEERING_PRINCIPL
 - Require human decisions at configured approval gates; never infer consent from a successful simulation.
 - Save outcomes with measured-versus-inferred labels to inform future evaluations.
 
+## Deterministic first when selecting production methods
+
+For media-related tasks, compare *existing footage edit/asset reuse*, *selective AI-assisted compositing/masking*, *image-based animation*, and *full generative video*. Choose the lowest-risk, lowest **expected cost per accepted output** approach that preserves the desired artistic/functional quality. Do not regenerate unchanged material simply because a generator is available. Account for repeatability, visual/character continuity, rights, retries, and human review.
+
+Do not enforce a blind deterministic-first sequence: if new motion, acting or complex effects require generative video, choose it and record why. No new paid calls without explicit authorization. Keep method selection integrated with the domain's existing planner and router.
+
 ## Guardrails
 
 - KISS, pragmatic SOLID, DRY, YAGNI; avoid premature abstractions and excessive agents.
