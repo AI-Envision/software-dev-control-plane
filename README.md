@@ -21,6 +21,7 @@ The goal is not maximum agent autonomy. The goal is AI-assisted engineering that
 - context-management
 - kiss-engineering
 - algorithmic-efficiency
+- adaptive-design
 - code-quality-comments
 
 ---
@@ -89,6 +90,10 @@ sdcp prepare-run \
   --project projects/example_project/project.yaml \
   --task projects/example_project/tasks/EX-001.yaml
 ```
+
+## Cross-project engineering standard
+
+See [SOLID / KISS / DRY / YAGNI and adaptive search](docs/CROSS_PROJECT_ENGINEERING_PRINCIPLES.md) and the [adaptive-design skill](skills/adaptive-design/SKILL.md). These are adopted policy documents; rollout to target repositories and fresh-session verification remain separate work.
 
 ## Design principles
 
